@@ -414,7 +414,7 @@ export function Portfolio() {
                 >
                   <div className="flex items-center gap-3 mb-4">
                     <div
-                      className={`p-3 rounded-full ${colorClasses[skill.color]}`}
+                      className={`p-3 rounded-full ${colorClasses[skill.color as keyof typeof colorClasses]}`}
                     >
                       <Icon className="w-6 h-6" />
                     </div>
