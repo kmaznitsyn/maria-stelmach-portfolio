@@ -1,6 +1,9 @@
+/* 1. Tailwind must be first */
 @import "tailwindcss";
-@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Courier+Prime:wght@400;700&family=Pirata+One&display=swap");
 
+/* 2. External CSS imports come immediately after */
+
+/* 3. Tailwind theme configuration */
 @theme {
   --font-gothic: "Pirata One", cursive;
   --font-hand: "Caveat", cursive;
@@ -18,9 +21,9 @@
   --animate-float-delayed: float 6s ease-in-out 3s infinite;
 }
 
+/* 4. Custom keyframes */
 @keyframes float {
-  0%,
-  100% {
+  0%, 100% {
     transform: translateY(0);
   }
   50% {
@@ -28,15 +31,18 @@
   }
 }
 
+/* 5. Utilities must be inside @layer */
 @layer utilities {
   .text-shadow {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
   }
+
   .text-shadow-sm {
     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
   }
 }
 
+/* 6. Normal CSS rules last */
 body {
   background-color: #faf7f2;
   color: #2d2a2e;

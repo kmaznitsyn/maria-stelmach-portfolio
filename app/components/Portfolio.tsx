@@ -437,7 +437,7 @@ export function Portfolio() {
         </section>
 
         {/* Projects Grid */}
-        <section className="py-20 md:py-32">
+        {/* <section className="py-20 md:py-32">
           <div className="text-center mb-20">
             <motion.h2
               initial={{
@@ -466,7 +466,7 @@ export function Portfolio() {
               <ProjectCard key={index} {...project} index={index} />
             ))}
           </div>
-        </section>
+        </section> */}
 
         {/* Contact / Sticker Section */}
         <section className="py-20 md:py-40 text-center relative">
